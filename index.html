@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071d1b" />
+    <title>رمضان کاؤنٹ ڈاؤن | کراچی</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="scene">
+      <span class="lantern left" aria-hidden="true">🏮</span
+      ><span class="lantern right" aria-hidden="true">🏮</span>
+      <div class="topline">کراچی، پاکستان · پاکستان اسٹینڈرڈ ٹائم</div>
+      <div class="moon" aria-hidden="true">🌙</div>
+      <h1>رمضان آنے میں باقی</h1>
+      <p class="sub">آئیے، رحمتوں اور برکتوں کے مہینے کا استقبال کریں</p>
+      <p class="hint">
+        کسی بھی وقت پر کلک کریں، آپ کے لیے پھولوں بھرا پیغام آئے گا ✨
+      </p>
+      <section class="cards" id="countdown" aria-label="رمضان تک باقی وقت">
+        <button class="card" type="button" data-unit="months">
+          <span class="number" id="months">—</span
+          ><span class="label">مہینے</span>
+        </button>
+        <button class="card" type="button" data-unit="days">
+          <span class="number" id="days">—</span><span class="label">دن</span>
+        </button>
+        <button class="card" type="button" data-unit="weeks">
+          <span class="number" id="weeks">—</span
+          ><span class="label">ہفتے</span>
+        </button>
+        <button class="card" type="button" data-unit="hours">
+          <span class="number" id="hours">—</span
+          ><span class="label">گھنٹے</span>
+        </button>
+        <button class="card" type="button" data-unit="minutes">
+          <span class="number" id="minutes">—</span
+          ><span class="label">منٹ</span>
+        </button>
+      </section>
+      <div
+        class="welcome hide"
+        id="welcome"
+        role="status"
+        aria-live="polite"
+      ></div>
+      <h2 class="hide" id="message">رمضان مبارک! 🌙</h2>
+      <p class="note">
+        متوقع آغاز: 8 فروری 2027 · حتمی تاریخ کا اعلان چاند کی رویت کے بعد ہوگا۔
+      </p>
+      <div class="footer">اللہ تعالیٰ ہمیں رمضان تک خیریت سے پہنچائے، آمین</div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
